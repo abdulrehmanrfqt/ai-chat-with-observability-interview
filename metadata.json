@@ -1,0 +1,5 @@
+{
+  "name": "AI Chat with Observability (Interview)",
+  "description": "A local-first AI chat web app that shows clickable follow-up suggestions, lets users rank them, and displays performance analytics on a dashboard.",
+  "requestFramePermissions": []
+}
